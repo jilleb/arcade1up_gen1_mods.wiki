@@ -9,3 +9,4 @@
 Even though the file is in \root, its permissions are set so any user can edit it. And since it runs at whenever you start a game, it's an easy way to reset the root password to a known value - "pass". After it has run once, you can edit the file again to remove the added line.
 
 You can now  login with username root, password pass
+Credits: BerryBerrySneaky
