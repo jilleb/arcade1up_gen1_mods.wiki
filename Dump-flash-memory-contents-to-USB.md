@@ -1,0 +1,6 @@
+- make sure you have an UART and USB connection ([see here](https://github.com/jilleb/arcade1up_gen1_mods/wiki/UART-and-USB-pinout) )
+- make sure you are logged in as root ([see here](https://github.com/jilleb/arcade1up_gen1_mods/wiki/Acquiring-Root-privileges))
+- plug in a usb drive
+- mount the usb drive: ```mount /dev/uba1 /mnt/udisk```
+- enter the following command ```dd if=/dev/mmcblk0 of=/mnt/udisk/mmcblk0.img```
+- After some time, the contents of the flash memory are copied to the img file on USB.
